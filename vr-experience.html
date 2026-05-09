@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VR Experience – Locação de Óculos de Realidade Virtual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#" class="nav-logo">
+    <img src="logo-white.svg" alt="VR Experience" style="height:44px;" />
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#como-funciona">Como Funciona</a></li>
+    <li><a href="#beneficios">Benefícios</a></li>
+    <li><a href="#segmentos">Segmentos</a></li>
+    <li><a href="#planos">Planos</a></li>
+    <li><a href="#contato" class="nav-cta">Solicitar Proposta</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-content">
+    <div class="hero-badge">Tecnologia Imersiva para o Mercado Imobiliário</div>
+    <h1>Venda mais com<br/><em>Realidade Virtual</em></h1>
+    <p>Locação de óculos VR de alta performance para imobiliárias, construtoras e incorporadoras. Proporcione visitas virtuais que encantam e convertem.</p>
+    <div class="hero-actions">
+      <a href="#contato" class="btn-primary">
+        Solicitar Proposta
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#como-funciona" class="btn-secondary">
+        Ver como funciona
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-carousel">
+      <div class="carousel-track">
+        <div class="carousel-slide">
+          <img src="https://images.unsplash.com/photo-1554474051-0256b98c36f8?q=80&w=1469&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Óculos VR" />
+            <!--<span class="img-label">Imóvel em VR</span>-->
+        </div>
+        <div class="carousel-slide">
+          <img src="https://images.unsplash.com/photo-1538388149542-5e24932d11a8?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Pessoa usando VR" />
+            <!--<span class="img-label">Imóvel em VR</span>-->
+        </div>
+        <div class="carousel-slide">
+          <img src="https://images.unsplash.com/photo-1592478411213-6153e4ebc07d?q=80&w=1112&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Estande / Evento" />
+            <!--<span class="img-label">Imóvel em VR</span>-->
+        </div>
+        <div class="carousel-slide">
+          <img src="https://images.unsplash.com/photo-1552871847-d81af14f486d?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tour Virtual 360°" />
+            <!--<span class="img-label">Imóvel em VR</span>-->
+        </div>
+        <div class="carousel-slide">
+          <img src="https://images.unsplash.com/photo-1660679856722-06514ad24dff?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Imóvel em VR" />
+          <!--<span class="img-label">Imóvel em VR</span>-->
+        </div>
+      </div>
+
+      <button class="carousel-btn prev" aria-label="Anterior">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+      </button>
+      <button class="carousel-btn next" aria-label="Próximo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      </button>
+
+      <div class="carousel-dots">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+        <button class="dot" data-index="2"></button>
+        <button class="dot" data-index="3"></button>
+        <button class="dot" data-index="4"></button>
+      </div>
+    </div>
+  </div>
+
+  <a href="#como-funciona" class="scroll-down" aria-label="Rolar para baixo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 5v14M5 12l7 7 7-7"/>
+    </svg>
+  </a>
+</section>
+
+<!-- STATS BAR — comentado até ter dados reais
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-number">+<span>300</span></div>
+    <div class="stat-label">Eventos realizados</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number"><span>98</span>%</div>
+    <div class="stat-label">Clientes satisfeitos</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number">+<span>5x</span></div>
+    <div class="stat-label">Engajamento nas visitas</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-number"><span>24h</span></div>
+    <div class="stat-label">Suporte técnico</div>
+  </div>
+</div>
+-->
+
+<!-- COMO FUNCIONA -->
+<section id="como-funciona" class="how-bg">
+  <div class="section-label">Processo</div>
+  <h2 class="section-title">Como <em>funciona</em></h2>
+  <p class="section-desc">Da solicitação ao evento, cuidamos de tudo para que você foque no que realmente importa: fechar negócios.</p>
+
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-number">01</div>
+      <div class="step-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+      </div>
+      <div class="step-title">Solicite sua proposta</div>
+      <p class="step-desc">Entre em contato e receba um orçamento personalizado de acordo com a data, local e quantidade de óculos necessários.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">02</div>
+      <div class="step-icon">
+        <svg viewBox="0 0 24 24"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+      </div>
+      <div class="step-title">Agende o evento</div>
+      <p class="step-desc">Definimos juntos a data e configuramos o conteúdo VR com os imóveis que você deseja apresentar.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">03</div>
+      <div class="step-icon">
+        <svg viewBox="0 0 24 24"><path d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8"/></svg>
+      </div>
+      <div class="step-title">Entregamos no local</div>
+      <p class="step-desc">Levamos os equipamentos calibrados e prontos para uso diretamente no ponto de venda ou evento.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-number">04</div>
+      <div class="step-icon">
+        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+      </div>
+      <div class="step-title">Treinamento da equipe</div>
+      <p class="step-desc">Treinamos rapidamente os seus colaboradores para que operem os equipamentos com segurança e ofereçam a melhor experiência aos visitantes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section id="beneficios">
+  <div class="benefits-layout">
+    <div>
+      <div class="section-label">Vantagens</div>
+      <h2 class="section-title">Por que escolher<br/><em>VR Experience?</em></h2>
+      <p class="section-desc">Diferenciação real no ponto de venda com tecnologia que impressiona e aumenta a taxa de conversão.</p>
+
+      <div class="benefits-list">
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24"><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h3>Visitas 360° imersivas</h3>
+            <p>Clientes visitam o imóvel sem sair do estande, em qualquer fase da obra.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h3>Instalação rápida e sem burocracia</h3>
+            <p>Equipamentos prontos em minutos. Sem necessidade de instalação técnica complexa.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h3>Custo-benefício superior</h3>
+            <p>Locação flexível por dia ou evento, sem compromisso de compra de equipamentos caros.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div class="benefit-text">
+            <h3>Equipamentos premium higienizados</h3>
+            <p>Óculos de última geração, higienizados antes de cada evento para máxima segurança.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="visual-card">
+      <div class="section-label" style="margin-bottom:8px;">Impacto no negócio</div>
+      <!-- métricas de resultado comentadas até ter dados reais
+      <div class="metric-row">
+        <div class="metric-box">
+          <div class="metric-val">+<span>40</span>%</div>
+          <div class="metric-label">Tempo no estande</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val">+<span>3x</span></div>
+          <div class="metric-label">Taxa de interesse</div>
+        </div>
+      </div>
+      -->
+      <div class="metric-row">
+        <div class="metric-box">
+          <div class="metric-val"><span>100</span>%</div>
+          <div class="metric-label">Digital, sem maquetes</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val"><span>4K</span></div>
+          <div class="metric-label">Resolução por olho</div>
+        </div>
+      </div>
+      <div class="tag-row">
+        <span class="tag">Meta Quest 3</span>
+        <span class="tag">Tour 360°</span>
+        <span class="tag">Planta interativa</span>
+        <span class="tag">Decoração virtual</span>
+        <span class="tag">Multiusuário</span>
+        <span class="tag">Sem fio</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEGMENTOS -->
+<section id="segmentos" class="segments-bg">
+  <div style="text-align:center; margin-bottom: 56px;">
+    <div class="section-label" style="justify-content:center;">Atendemos</div>
+    <h2 class="section-title">Ideal para <em>todo o setor</em></h2>
+    <p class="section-desc" style="margin: 0 auto;">Da construtora ao corretor autônomo, temos a solução certa para o seu negócio.</p>
+  </div>
+
+  <div class="segments-grid">
+    <div class="segment-card">
+      <div class="seg-icon">
+        <svg viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+      </div>
+      <div class="seg-title">Construtoras e Incorporadoras</div>
+      <p class="seg-desc">Apresente empreendimentos na planta com total imersão. Reduza a necessidade de apartamentos decorados físicos.</p>
+    </div>
+    <div class="segment-card">
+      <div class="seg-icon">
+        <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <div class="seg-title">Imobiliárias</div>
+      <p class="seg-desc">Ofereça tours virtuais em lançamentos e imóveis prontos. Modernize o atendimento e conquiste novos clientes.</p>
+    </div>
+    <div class="segment-card">
+      <div class="seg-icon">
+        <svg viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      </div>
+      <div class="seg-title">Feiras e Eventos</div>
+      <p class="seg-desc">Destaque-se em feiras de imóveis e eventos corporativos com uma experiência que ninguém vai esquecer.</p>
+    </div>
+    <div class="segment-card">
+      <div class="seg-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+      </div>
+      <div class="seg-title">Corretores Autônomos</div>
+      <p class="seg-desc">Impressione seus clientes com tecnologia de ponta sem precisar investir em equipamentos próprios.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section id="planos">
+  <div style="text-align:center; margin-bottom: 56px;">
+    <div class="section-label" style="justify-content:center;">Planos</div>
+    <h2 class="section-title">Planos para <em>cada necessidade</em></h2>
+    <p class="section-desc" style="margin: 0 auto;">Transparência total nos valores. Escolha o que melhor se adapta ao seu evento.</p>
+  </div>
+
+  <div class="plans-grid">
+    <div class="plan-card">
+      <div class="plan-name">Diária</div>
+      <div class="plan-price">R$ <span style="font-size:40px;">120</span></div>
+      <div class="plan-period">por dia de evento</div>
+      <div class="plan-divider"></div>
+      <ul class="plan-features">
+        <li>Óculos VR de alta performance</li>
+        <li>Conteúdo configurado para o evento</li>
+        <li>Entrega e retirada inclusa</li>
+        <li>Suporte remoto</li>
+        <li>Treinamento básico de uso</li>
+      </ul>
+      <a href="#contato" class="plan-cta plan-cta-outline">Solicitar orçamento</a>
+    </div>
+
+    <div class="plan-card">
+      <div class="plan-name">Fim de Semana</div>
+      <div class="plan-price">R$ <span style="font-size:40px;">300</span></div>
+      <div class="plan-period">sábado e domingo</div>
+      <div class="plan-divider"></div>
+      <ul class="plan-features">
+        <li>Óculos VR de alta performance</li>
+        <li>Conteúdo configurado para o evento</li>
+        <li>Entrega e retirada inclusa</li>
+        <li>Suporte remoto</li>
+        <li>Treinamento básico de uso</li>
+      </ul>
+      <a href="#contato" class="plan-cta plan-cta-outline">Solicitar orçamento</a>
+    </div>
+
+    <div class="plan-card featured">
+      <div class="plan-badge">Mais popular</div>
+      <div class="plan-name">Mensal</div>
+      <div class="plan-price">R$ <span style="font-size:40px;">1.200</span></div>
+      <div class="plan-period">1º mês por R$ 1.000 · renovação mensal</div>
+      <div class="plan-divider"></div>
+      <ul class="plan-features">
+        <li>Óculos VR de alta performance</li>
+        <li>Uso contínuo durante o mês</li>
+        <li>Conteúdo configurado para o evento</li>
+        <li>Entrega e retirada inclusa</li>
+        <li>Suporte remoto</li>
+        <li>Treinamento básico de uso</li>
+      </ul>
+      <a href="#contato" class="plan-cta plan-cta-solid">Solicitar orçamento</a>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS — comentado até ter depoimentos reais
+<section class="testimonials-bg">
+  <div style="text-align:center; margin-bottom: 56px;">
+    <div class="section-label" style="justify-content:center;">Depoimentos</div>
+    <h2 class="section-title">O que nossos <em>clientes dizem</em></h2>
+  </div>
+
+  <div class="test-grid">
+    <div class="test-card">
+      <div class="test-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="test-quote">"A VR Experience transformou nosso lançamento. Os clientes ficavam muito mais tempo no estande e a taxa de reservas superou todas as expectativas."</p>
+      <div class="test-author">
+        <div class="test-avatar">RA</div>
+        <div>
+          <div class="test-name">Ricardo Almeida</div>
+          <div class="test-role">Diretor Comercial · Construtora Almeida</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-card">
+      <div class="test-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="test-quote">"Usamos no nosso stand da feira e foi o diferencial. Todo mundo queria experimentar e isso gerou muitos leads qualificados para a nossa equipe."</p>
+      <div class="test-author">
+        <div class="test-avatar">FC</div>
+        <div>
+          <div class="test-name">Fernanda Costa</div>
+          <div class="test-role">Gerente de Marketing · ImóvelMax</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="test-card">
+      <div class="test-stars"><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div><div class="star"></div></div>
+      <p class="test-quote">"Atendimento impecável do início ao fim. A equipe chegou no horário, tudo funcionando perfeitamente. Com certeza usaremos novamente."</p>
+      <div class="test-author">
+        <div class="test-avatar">MS</div>
+        <div>
+          <div class="test-name">Marcos Silva</div>
+          <div class="test-role">Corretor Autônomo · CRECI 12345</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+-->
+
+<!-- CTA FINAL / CONTATO -->
+<section id="contato" class="cta-section">
+  <h2 class="cta-title">Pronto para <em>inovar</em><br/>suas vendas?</h2>
+  <p class="cta-desc">Entre em contato agora e receba uma proposta personalizada para o seu próximo evento ou lançamento.</p>
+  <div class="cta-actions">
+    <a href="https://wa.me/5519996064757" class="btn-primary" target="_blank">
+      Falar no WhatsApp
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+    <a href="mailto:vrexperience.contato@gmail.com" class="btn-secondary">
+      Enviar e-mail
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo-white.svg" alt="VR Experience" style="height:48px;" />
+      <p>Locação de óculos de realidade virtual para o mercado imobiliário. Tecnologia que transforma visitas em experiências inesquecíveis.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="#como-funciona">Como Funciona</a></li>
+        <li><a href="#beneficios">Benefícios</a></li>
+        <li><a href="#segmentos">Segmentos</a></li>
+        <li><a href="#planos">Planos</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="https://wa.me/5519996064757">WhatsApp</a></li>
+        <li><a href="mailto:vrexperience.contato@gmail.com">E-mail</a></li>
+        <li><a href="https://instagram.com/vr.experience.360">Instagram</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Termos de Uso</a></li>
+        <li><a href="#">Privacidade</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 VR Experience. Todos os direitos reservados.</p>
+    <div class="footer-social">
+      <a href="https://instagram.com/vr.experience.360" class="social-link" title="Instagram">IG</a>
+      <a href="#" class="social-link" title="LinkedIn">in</a>
+      <a href="https://wa.me/5519996064757" class="social-link" title="WhatsApp">WA</a>
+    </div>
+  </div>
+</footer>
+
+<!-- FAB WHATSAPP -->
+<a href="https://wa.me/5519996064757?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20loca%C3%A7%C3%A3o%20de%20%C3%B3culos%20VR." class="fab-whatsapp" target="_blank" aria-label="Falar no WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.117.549 4.107 1.51 5.833L.057 23.215a.75.75 0 00.92.92l5.382-1.453A11.953 11.953 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.705 9.705 0 01-4.95-1.356l-.355-.211-3.683.994.994-3.683-.211-.355A9.705 9.705 0 012.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z"/>
+  </svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
